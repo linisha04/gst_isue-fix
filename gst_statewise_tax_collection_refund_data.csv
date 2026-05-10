@@ -1,0 +1,419 @@
+fiscal_year,state_name,cgst_refund_crore,sgst_refund_crore,igst_refund_crore,cess_refund_crore,total_refund_crore,month,data_source,released_on,updated_on,is_aggregate
+2025-26,Jammu and Kashmir,3.47,3.4,1.45,,8.32,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,1.9,2.59,6.3,,10.79,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,2.8,1.94,2.93,,7.67,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,1.42,1.56,4.58,,7.5600000000000005,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,1.48,1.69,7.78,,10.95,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,3.46,4.16,7.73,,15.350000000000001,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,8.7200000000000006,9.16,13.73,,31.610000000000003,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,8.02,8.85,24.16,,41.03,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,9.0100000000000016,9.5,16.82,,35.33,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,5.67,5.62,11.21,,22.5,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jammu and Kashmir,14.58,13.3,25.82,,53.7,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,11.77,23.87,93.67,,129.31,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,14.89,32.380000000000003,33.869999999999997,,81.14,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,13.01,27.21,27.28,,67.5,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,18.93,29.95,72.75,,121.63,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,11.07,23.91,49.97,,84.95,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,20.8,25.69,66.13,,112.62,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,16.579999999999998,36.5,47.48,,100.56,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,25.6,33.08,50.47,,109.15,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,32.879999999999995,56.949999999999996,89.539999999999992,,179.36999999999998,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,27.13,40.49,141.91999999999999,,209.54,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Himachal Pradesh,34.58,45.17,107.68,,187.43,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,122.23,177.53,59.56,,359.32,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,46.11,75.099999999999994,50.55,,171.76,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,20.78,31.22,11.01,,63.01,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,41.03,70.81,28.32,,140.16,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,96.07,155.58000000000001,74.59,,326.24,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,109.52,155.32,97.56,,362.4,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,21.67,40.880000000000003,15.9,,78.45,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,21.65,37.68,9.8699999999999992,,69.2,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,92.800000000000011,199.94,37.18,,329.92,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,68.72,192.5,31.74,,292.96000000000004,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Punjab,51.75,110.46,56.82,,219.02999999999997,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,0.36,0.41,2,,2.77,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,1.18,1.1599999999999999,23.75,,26.09,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,0.81,0.86,5.64,,7.31,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,1.35,1.35,7.41,,10.11,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,1.86,1.73,5.09,,8.68,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,0.69,0.97,3.7,,5.36,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,1.69,1.43,1.1200000000000001,,4.24,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,0.95,0.95,0.75,,2.65,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,0.10999999999999999,0.27999999999999997,0.46,,0.85,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,1.74,1.74,21.63,,25.11,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chandigarh,0.28999999999999998,0.28999999999999998,2.83,,3.41,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,14.63,29.31,33.44,,77.38,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,32.03,45.33,57.66,,135.01999999999998,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,24.54,36.21,65.760000000000005,,126.51,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,13.03,20.010000000000002,20.41,,53.45,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,10.92,14.88,21.39,,47.19,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,17.45,25.11,57.54,,100.1,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,18.170000000000002,25.37,31.05,,74.59,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,18.18,25.04,87.03,,130.25,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,33.25,53.180000000000007,51.809999999999995,,138.24,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,48.59,77.12,69.37,,195.08,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttarakhand,24.42,35.15,43.77,,103.34,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,133.77000000000001,171.35,310.24,,615.36,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,201.47,226.7,1551.64,,1979.81,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,213.48,237.97,400.56,,852.01,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,261.02999999999997,256.24,448.03,,965.3,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,143.41,154.81,289.08999999999997,,587.30999999999995,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,177.43,218.47,661.67,,1057.57,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,186.28,202.45,322.25,,710.98,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,118.82,122.92,232.65,,474.39,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,199.15,213.07,956.35,,1368.5700000000002,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,217.11,234.3,328.91,,780.32,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Haryana,139.19,163.37,295.10000000000002,,597.66000000000008,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,44.93,55.74,65.97,,166.64,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,62.61,80.22,92.07,,234.89999999999998,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,52.4,60.96,81.75,,195.11,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,73.53,89.52,117.7,,280.75,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,30.04,39.22,49.04,,118.29999999999998,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,70.760000000000005,93,1705.35,,1869.11,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,75.41,91.22,159.72,,326.35000000000002,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,26.31,33.03,52.02,,111.36000000000001,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,42.330000000000005,53.49,1436.83,,1532.6499999999999,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,49.77,67.69,108.87,,226.33,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Delhi,48.92,68.38,63.45,,180.75,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,68.900000000000006,80.09,146.03,,295.02,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,119.86,189.84,249.86,,559.55999999999995,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,64.02,91.16,107.99,,263.17,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,103.22,122.28,167.13,,392.63,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,82.02,102.48,157.31,,341.81,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,113.36,136.51,202.87,,452.74,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,72.650000000000006,95.69,80.05,,248.39,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,44.01,63.35,64.72,,172.07999999999998,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,127.30000000000001,159.22999999999999,163.74,,450.27,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,80.760000000000005,97.51,124.59,,302.86,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Rajasthan,75.599999999999994,93.27,134.91999999999999,,303.78999999999996,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,183.68,175.8,249.23,,608.71,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,316.12,293.18,346.08,,955.37999999999988,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,168.47,184.53,357.86,,710.86,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,197.04,199.51,232.71,,629.26,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,155.85,147.77000000000001,486.1,,789.72,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,202.71,228.22,426.68,,857.61,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,182.39,179.5,189.09,,550.98,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,144.02000000000001,154.15,205.03,,503.20000000000005,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,257.41999999999996,275.08,415.49,,947.99,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,179.41,199.38,305.29000000000002,,684.07999999999993,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Uttar Pradesh,182.16,210.62,267.73,,660.51,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,0.87,0.64,1.34,,2.85,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,5.14,5.43,0.75,,11.32,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,5.73,6.1,8.34,,20.170000000000002,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,3.84,4.18,7.33,,15.35,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,1.34,1.26,1.84,,4.4400000000000004,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,5.08,4.91,5.58,,15.57,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,9.17,10.039999999999999,4.38,,23.59,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,3.34,3.24,6.52,,13.1,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,4.54,4.0599999999999996,3.5400000000000009,,12.14,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,8.23,5.12,3.5,,16.850000000000001,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Bihar,2.58,2.61,8.2799999999999994,,13.469999999999999,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0.11,0.070000000000000007,0.11,,0.28999999999999998,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0.01,0.01,0,,0.02,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0.05,0.02,0.1,,0.17,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0,0,0,,0,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0.02,0.02,0.73,,0.77,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0.02,0.02,0.02,,0.06,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0.04,0.04,0.4,,0.48000000000000004,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0.43,0.43,0.16,,1.02,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,1.44,1.44,0,,2.88,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0.69,0.69,0.15,,1.5299999999999998,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Sikkim,0,0,0.09,,0.09,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0.6,0.51,0,,1.1099999999999999,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0,0,0,,0,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0.55000000000000004,0.55000000000000004,0.17,,1.27,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0.2,0.2,0.01,,0.41000000000000003,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0.03,0.03,0,,0.06,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0.16,0.16,0.31,,0.63,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0.59,0.59,0,,1.18,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0,0,0,,0,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0.9,0.9,0.18,,1.98,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,2.38,2.34,0.070000000000000007,,4.79,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Arunachal Pradesh,0.75,0.68,0,,1.4300000000000002,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,0.23,0.36,0.06,,0.64999999999999991,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,2.4700000000000002,2.35,3.71,,8.5300000000000011,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,0,0,0,,0,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,1.1599999999999999,1.06,0.01,,2.2299999999999995,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,0.35,0.35,4.63,,5.33,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,0.69,0.69,6.66,,8.0399999999999991,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,1.82,1.85,0,,3.67,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,1.18,1.18,0,,2.36,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,2.4299999999999997,2.5700000000000003,4.5199999999999996,,9.52,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,0.27,0.09,0.35,,0.71,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Nagaland,1.42,1.55,0.06,,3.03,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,0.34,0.33,0.09,,0.76,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,1.74,1.74,0,,3.48,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,1.48,5.56,0,,7.0399999999999991,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,3.22,2.58,0,,5.8000000000000007,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,0.1,0.1,0,,0.2,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,0.75,0.7,0,,1.45,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,0.56000000000000005,0.43,0.17,,1.1599999999999999,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,0.55000000000000004,1.3,0,,1.85,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,0.77999999999999992,1.1199999999999999,0,,1.9,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,0.68,0.62,0,,1.3,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Manipur,0.24,0.24,0.01,,0.49,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.05,0.05,0,,0.1,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.73,0.78,0,,1.51,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.02,0.02,0,,0.04,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.7,0.81,0,,1.51,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,1.96,1.95,2.25,,6.16,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.03,0.02,0,,0.05,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.2,0.11,0,,0.31,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.3,0.3,0,,0.6,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.84,0.74,0,,1.58,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,4.55,4.55,0.01,,9.11,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Mizoram,0.26,0.09,0,,0.35,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.01,0.01,0.3,,0.32,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.65,0.55000000000000004,0.06,,1.2600000000000002,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.57999999999999996,0.56000000000000005,0.070000000000000007,,1.2100000000000002,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.39,0.39,0.05,,0.83000000000000007,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.05,0.04,0,,0.09,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.2,0.2,0,,0.4,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.11,0.11,0.03,,0.25,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.27,0.27,0.09,,0.63,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.05,0.9,0.08,,1.03,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.28000000000000003,0.22,0.03,,0.53,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tripura,0.01,0.02,0.06,,0.09,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.15,0.070000000000000007,0.06,,0.28000000000000003,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.16,0.15,0.13,,0.44,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.28999999999999998,0.28999999999999998,0.09,,0.66999999999999993,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.09,0.02,0.1,,0.21000000000000002,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.43,0.43,6.78,,7.6400000000000006,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.54,0.56999999999999995,0.17,,1.2799999999999998,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.12,0.12,1.26,,1.5,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.73,0.73,0.06,,1.52,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.069999999999999979,0.079999999999999988,0.97,,1.1199999999999999,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0,0,0.02,,0.02,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Meghalaya,0.68,0.48,0.41,,1.57,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,6.11,27.52,60.27,,93.9,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,10.210000000000001,12.97,1.18,,24.36,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,3.24,3.98,2.31,,9.5300000000000011,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,10.119999999999999,8.86,4.1100000000000003,,23.089999999999996,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,44.57,14.52,7.16,,66.25,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,8.19,8.2100000000000009,44.76,,61.16,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,5.87,5.33,1.77,,12.969999999999999,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,8.59,7.49,3.99,,20.07,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,7.1899999999999995,6.9599999999999991,2.1199999999999997,,16.27,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,6.61,6.66,58.55,,71.819999999999993,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Assam,19.010000000000002,17.149999999999999,15.15,,51.309999999999995,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,92.18,120.3,96.97,,309.45000000000005,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,146.35,187.58,100.89,,434.82,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,119.07,134.59,87.72,,341.38,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,146.91999999999999,159.5,129.05000000000001,,435.46999999999997,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,62.59,73.58,72.69,,208.86,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,119.24,125.57,122.49,,367.3,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,106.18,120.73,90.57,,317.48,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,72.86,78.66,55.57,,207.08999999999997,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,124.35,147.07999999999998,133.30000000000001,,404.72999999999996,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,115.63,137.75,140.96,,394.34000000000003,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,West Bengal,75.930000000000007,86.52,57.85,,220.29999999999998,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,13.42,13.39,129.41999999999999,,156.22999999999999,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,17.97,21.99,33.29,,73.25,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,3.93,3.98,3.55,,11.46,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,8.1199999999999992,7.74,12.67,,28.53,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,2.79,5.01,1.74,,9.5399999999999991,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,9.86,16.79,2.95,,29.599999999999998,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,19.2,19.23,31.31,,69.739999999999995,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,1.26,1.47,1.9,,4.63,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,11.25,11.620000000000001,4.99,,27.86,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,10.130000000000001,17.02,18.13,,45.28,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Jharkhand,6.84,11.4,9.65,,27.89,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,109.92,105.53,55.05,,270.5,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,60.32,68.67,120.19,,249.18,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,27.91,30.45,60.78,,119.14,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,60.45,71.569999999999993,149.94,,281.95999999999998,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,102.66,114.99,227.32,,444.96999999999997,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,45.83,54.82,37.880000000000003,,138.53,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,49.37,49.96,187.45,,286.77999999999997,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,81.209999999999994,87.91,43.95,,213.07,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,137.16999999999999,142.99,242.39999999999998,,522.55999999999995,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,132.13,150.41999999999999,33.51,,316.05999999999995,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Odisha,45.32,54.6,78.84,,178.76,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,9.82,13.33,13.83,,36.979999999999997,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,22.74,20.239999999999998,15.74,,58.72,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,8.5399999999999991,8.8800000000000008,15.64,,33.06,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,18.690000000000001,21.04,16.37,,56.100000000000009,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,17.23,14.61,24.45,,56.29,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,9.59,9.4700000000000006,13.67,,32.730000000000004,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,13.91,14.28,13.78,,41.97,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,8.8699999999999992,11.7,3.01,,23.58,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,14.06,13.24,20.509999999999998,,47.81,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,14.92,17.11,15.01,,47.04,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Chhattisgarh,14.9,14.73,12.83,,42.46,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,71.48,76.08,68.930000000000007,,216.49,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,101.77,102.55,143.21,,347.53,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,39.020000000000003,45.82,90.33,,175.17000000000002,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,47.67,60.95,55.6,,164.22,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,72.97,76.19,116.13,,265.28999999999996,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,78.34,97.66,106.72,,282.72000000000003,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,37.71,48.43,64.260000000000005,,150.4,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,30.43,47.11,28.33,,105.86999999999999,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,88.350000000000009,112.78999999999999,114.03,,315.16999999999996,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,55.81,83.43,87.33,,226.57,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Madhya Pradesh,45.25,49.07,97.17,,191.49,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,498.36,692.87,948.83,,2140.06,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,699.98,928.6,1035.83,,2664.41,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,593.20000000000005,722.34,1101.55,,2417.09,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,525.57000000000005,652.39,3626.27,,4804.2299999999996,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,379.4,504.39,686.81,,1570.6,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,492.58,642.97,681.43,,1816.98,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,529.99,691.12,723.98,,1945.0900000000001,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,295.92,422.06,405.33,,1123.31,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,749.11999999999989,1124.97,616.61,,2490.6999999999998,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,651.82000000000005,902.83,570.95000000000005,,2125.6000000000004,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Gujarat,490.04,629.05999999999995,704.16,,1823.2599999999998,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,24.56,31.7,116.58,,172.84,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,30.9,47.4,123.41,,201.70999999999998,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,29.2,36.94,50.38,,116.52000000000001,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,16.600000000000001,44.61,138.75,,199.96,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,21.08,36.03,91.26,,148.37,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,11.72,22.84,56.04,,90.6,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,18.07,26.14,117.36,,161.57,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,34.32,38.43,133.79,,206.54,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,21.919999999999998,34.56,368.90999999999997,,425.39,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,66.44,23.12,237.03,,326.59000000000003,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Dadra and Nagar Haveli,18.47,46.34,291.77,,356.58,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,670.17,792.42,909.23,,2371.8199999999997,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,893.67,1473.1,1208.29,,3575.06,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,652.46,896.36,981.78,,2530.6000000000004,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,665.45,1289.3599999999999,1038.1400000000001,,2992.95,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,392.46,600.15,679.71,,1672.32,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,629.98,835.45,1019.06,,2484.4899999999998,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,578.29,1459.88,1323.06,,3361.23,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,423.51,482.47,512.20000000000005,,1418.18,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,712.43000000000006,1005.9499999999999,1086.8999999999999,,2805.2799999999997,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,550.95000000000005,848.44,999.98,,2399.37,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Maharashtra,485.34,687.18,587.20000000000005,,1759.72,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,660.86,692.7,1060.69,,2414.25,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,489.28,522.73,1538.7,,2550.71,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,636.65,660,1023.99,,2320.6400000000003,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,448.85,471.53,1177.03,,2097.41,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,535.21,551.63,931.24,,2018.0800000000002,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,565.16,607.16999999999996,1560.12,,2732.45,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,420.81,429.77,736.79,,1587.37,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,353.37,339.5,781.74,,1474.6100000000001,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,968.75,986.97,1533.17,,3488.8900000000003,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,441.19,533.29,936.66,,1911.1399999999999,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Karnataka,166.56,169.19,609.87,,945.62,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,4.4800000000000004,6.59,46.59,,57.660000000000004,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,12.34,15.27,44.25,,71.86,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,6.83,6.76,60.18,,73.77,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,3.48,4.6399999999999997,35.35,,43.47,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,2.57,2.87,57.38,,62.82,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,7.61,11.48,7.55,,26.64,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,3.63,4.09,15.3,,23.02,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,5.19,5.24,32.340000000000003,,42.77,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,9.6,15.659999999999998,72.91,,98.169999999999987,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,1.49,1.77,9.24,,12.5,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Goa,6.08,6.27,41.37,,53.72,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0.02,,0.02,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Lakshawdeep,0,0,0,,0,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,23.77,33.78,42.25,,99.8,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,86.68,88.33,68.75,,243.76,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,45.21,44.85,40.99,,131.05000000000001,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,43.99,42.56,63.86,,150.41000000000003,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,38.21,69.09,20.48,,127.78000000000002,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,26.99,29.63,28.49,,85.11,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,24.69,43.47,32.950000000000003,,101.11,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,13.66,15.48,19.5,,48.64,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,61.22,62.980000000000004,62.79,,186.99,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,38.58,38.96,36.700000000000003,,114.24,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Kerala,19.73,24.06,21.51,,65.3,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,296.95999999999998,327.14,484,,1108.0999999999999,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,527.4,600.29999999999995,849.07,,1976.77,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,305.17,425.25,391.2,,1121.6200000000001,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,301.37,548.34,329.82,,1179.53,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,260.58,263.26,372.57,,896.40999999999985,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,407.53,603.72,460.9,,1472.15,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,302.62,392.86,422.93,,1118.4100000000001,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,287.97000000000003,500.45,473.83,,1262.25,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,336.82,480.26000000000005,477.91000000000008,,1294.9900000000002,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,347.86,411.73,373.83,,1133.42,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Tamil Nadu,306.89999999999998,325.33,410.11,,1042.3400000000001,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,4.8499999999999996,0.81,12.1,,17.759999999999998,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,2.16,1.49,27.38,,31.03,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,1.0900000000000001,1.44,19.239999999999998,,21.77,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,0.84,0.94,26.28,,28.060000000000002,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,0.24,0.3,6.04,,6.58,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,5.98,6.82,51.71,,64.510000000000005,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,2.6,1.43,14.06,,18.09,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,6.3,6.22,19.48,,32,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,2.74,3.2300000000000004,41.849999999999994,,47.819999999999993,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,2.15,1.97,10.5,,14.620000000000001,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Puducherry,1.58,1.17,18.489999999999998,,21.24,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0,0,0,,0,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,1.27,1.27,2.37,,4.91,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0.12,0.05,4.78,,4.95,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0.05,0.03,0.01,,0.09,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0,0,7.48,,7.48,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0.25,0.25,0.46,,0.96,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0.73,0.66,3.27,,4.66,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0.01,0.01,0,,0.02,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0.23,0.23,0.39,,0.85000000000000009,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,0.21,0.21,0.57999999999999996,,1,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andaman and Nicobar Islands,1.33,1.23,0.97,,3.5300000000000002,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,121.95,144.15,630.63,,896.73,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,290.58,292.89,406.83,,990.3,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,121.15,130.16,238.09,,489.4,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,232.83,288.88,500.02,,1021.73,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,109.75,113.48,283.61,,506.84000000000003,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,161.77000000000001,235.38,336.03,,733.18,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,207.33,218.39,500.46,,926.18000000000006,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,127.79,159.84,357.11,,644.74,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,180.29,199.97,564.41999999999996,,944.68,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,135.91,116.89,301.72000000000003,,554.52,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Telangana,117.33,127,326.72000000000003,,571.04999999999995,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,36.21,48.44,215.48,,300.13,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,41.02,46.77,229.71,,317.5,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,31.62,35.950000000000003,130.16,,197.73000000000002,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,65.069999999999993,68.25,236.7,,370.02,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,22.29,31.06,258.44,,311.78999999999996,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,91.75,77.73,162.56,,332.04,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,55.68,68.02,358.39,,482.09,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,12,25.62,238.22,,275.84000000000003,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,41.84,55.959999999999994,187.61,,285.41000000000003,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,34.65,41.92,572.58000000000004,,649.15000000000009,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Andhra Pradesh,28,32.81,185.7,,246.51,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0,0,0,,0,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0,0,0,,0,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0.31,0.3,0,,0.61,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0.19,0.19,0,,0.38,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0.69,0.7,0,,1.39,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0.32,0.13,0.02,,0.47000000000000003,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0,0,0,,0,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0,0,0,,0,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,1.73,1.19,0,,2.92,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0.01,0.01,0,,0.02,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Ladakh,0.15,0.15,0.08,,0.38,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,1.4,1.4,0,,2.8,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,1,1,0,,2,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,0,0,0,,0,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,0,0,0,,0,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,0,0,0,,0,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,1.75,1.75,0,,3.5,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,0,0,0,,0,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,1.75,1.75,0,,3.5,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,0,0,0.48,,0.48,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,1,1,0,,2,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,Other Territory,3.8,3.8,0,,7.6,February,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,April,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,May,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,June,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,July,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,August,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,September,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,October,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,November,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,December,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,January,RBI Goods and Services,2025-05-01,2026-05-10,f
+2025-26,OIDAR,0,0,0,,0,February,RBI Goods and Services,2025-05-01,2026-05-10,f
